@@ -63,8 +63,8 @@ cargo build --release
 
 The repository pins two submodules:
 
-- `third_party/slimdeer` at `38ce560` (https://github.com/heydeer/pngdeer). That commit publishes the library as the `slimdeer` crate.
-- `third_party/zopfli` at `df1517d` (https://github.com/google/zopfli)
+- `third_party/slimdeer` at `eafae5e` (https://github.com/heydeer/pngdeer). That commit publishes the library as the `slimdeer` crate.
+- `third_party/zopfli` at `03ca78f` (https://github.com/google/zopfli)
 
 `build.rs` compiles ZopfliPNG's library sources and links them into `crunch`. The Cargo root repeats slimdeer's `fast-ssim2` patch so scores match slimdeer's own binary. The submodule also contains vendored codecs that this build does not compile.
 
